@@ -1,25 +1,30 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:9D4EDD&height=200&section=header&text=PAVAN%20E%20R&fontSize=55&fontColor=D9B8FF&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%7C%20ML%20Engineer%20%7C%7C%20B.E.%20CSE(AIML)&descAlignY=60&descColor=C9D1D9&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:0D1117,100:9D4EDD&height=300&section=header&text=PAVAN%20E%20R&fontSize=75&fontColor=E9D5FF&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%7C%20ML%20Engineer%20%7C%7C%20B.E.%20CSE(AIML)&descAlignY=60&descSize=23&descColor=E9D5FF&animation=fadeIn" width="100%" alt="Pavan E R Profile Header"/>
+
+<br/>
 
 <a href="https://github.com/pavaner2007">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duetone=9D4EDD&center=true&vCenter=true&width=650&height=110&background=00000000&lines=root%40pavan%3A~%24+whoami;>+B.E.+CSE(AIML)+Student+%40+Sri+Eshwar+College;>+Stack%3A+React+%7C+Node.js+%7C+FastAPI+%7C+Python;>+Open+to+Full+Stack+%2F+ML+Engineer+roles_" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=70&lines=root%40pavan%3A~%24+whoami;B.E.+CSE(AIML)+Student+%40+Sri+Eshwar+College;Building+Agentic+AI%2C+MCP+Servers+%26+LLM+Gateways;Open+to+AI%2FML+%26+Full-Stack+Engineering+roles" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-![Degree](https://img.shields.io/badge/Degree-B.E._CSE(AIML)-0D1117?style=flat-square&labelColor=0D1117&color=6A0DAD)
-![University](https://img.shields.io/badge/University-Sri_Eshwar_College_of_Engineering-0D1117?style=flat-square&labelColor=0D1117&color=6A0DAD)
-![Status](https://img.shields.io/badge/Status-5th_Semester-0D1117?style=flat-square&labelColor=0D1117&color=6A0DAD)
+![Degree](https://img.shields.io/badge/Degree-B.E._CSE(AIML)-0D1117?style=flat-square&labelColor=0D1117&color=8B2FC9)
+![University](https://img.shields.io/badge/University-Sri_Eshwar_College_of_Engineering-0D1117?style=flat-square&labelColor=0D1117&color=8B2FC9)
+![Status](https://img.shields.io/badge/Status-5th_Semester-0D1117?style=flat-square&labelColor=0D1117&color=8B2FC9)
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=BB86FC&label=&labelColor=0D1117)](https://www.linkedin.com/in/pavan-e-r-969616327/)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=BB86FC&label=&labelColor=0D1117)](mailto:eethamukkalaramadaspavan.2024aiml@sece.ac.in)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=BB86FC&label=&labelColor=0D1117)](https://github.com/pavaner2007)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=C084FC&label=&labelColor=0D1117)](https://www.linkedin.com/in/pavan-e-r-969616327/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=C084FC&label=&labelColor=0D1117)](mailto:eethamukkalaramadaspavan.2024aiml@sece.ac.in)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=C084FC&label=&labelColor=0D1117)](https://github.com/pavaner2007)
 
-![Profile Views](https://komarev.com/ghpvc/?username=pavaner2007&color=6A0DAD&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/pavaner2007?style=flat-square&color=6A0DAD&labelColor=0D1117&label=FOLLOWERS)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=pavaner2007&color=8B2FC9&style=flat-square&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/pavaner2007?style=flat-square&color=8B2FC9&labelColor=0D1117&label=FOLLOWERS)
 
 </div>
 
@@ -27,219 +32,187 @@
 
 ### `$ cat about_me.md`
 
-Aspiring Full Stack Developer and Machine Learning Engineer currently pursuing a B.E. in CSE (AI/ML) at Sri Eshwar College of Engineering. I build scalable web platforms and AI-powered tools — from collaborative study platforms with context-aware chatbots to automated repository intelligence systems. Always learning, always shipping.
+AI/ML Engineer and Full-Stack Developer pursuing a B.E. in CSE (AI/ML) at Sri Eshwar College of Engineering. Experienced in building multi-step Agentic AI workflows, semantic MCP routing layers, and production-grade Multi-LLM gateways with failover and cost controls. Focused on turning complex LLM systems into reliable, low-latency software.
 
 ```bash
-ROLE     : Full Stack Developer / ML Engineer (Aspiring)
-EXP      : Student — B.E. CSE(AIML), 2024–2028
-DOMAIN   : AI/ML, Full-Stack Web Development
-STACK    : React, Node.js, MongoDB, FastAPI, PostgreSQL, Python, Java
-OPEN_TO  : Full Stack Developer Intern / ML Engineer Intern roles
+ROLE     : AI/ML Engineer & Full-Stack Developer
+EXP      : Agentic AI Intern @ Aptitude Guru (May – Jun 2026)
+DEGREE   : B.E. CSE(AIML), Sri Eshwar College of Engineering (2024–2028)
+FOCUS    : Agentic AI, MCP, Multi-LLM Infrastructure, Full-Stack Web, Data Engineering
+STACK    : Python, FastAPI, LangGraph, LangChain, React, TypeScript, PostgreSQL, AWS
 ```
 
-<br/>
+---
 
 ### `$ tech --stack`
 
-<div align="center">
-
 **Languages**
-<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts&theme=dark" />
 
-<br/><br/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts&theme=dark" />
+</p>
 
 **Frameworks & Web**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,fastapi&theme=dark" />
 
-<br/><br/>
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,react,nodejs,express&theme=dark" />
+</p>
+
+**AI / ML & Generative AI**
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+</p>
+
+- LangChain
+- LangGraph
+- Model Context Protocol (MCP)
+- Retrieval-Augmented Generation (RAG)
+- Multi-Agent Architectures
+- Sentence Transformers
+- Prompt Engineering
 
 **Databases, Cloud & Tools**
-<br/>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,aws,vercel,render,git,github,vscode&theme=dark" />
 
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,aws,docker,git,github,vscode,linux&theme=dark" />
+</p>
 
-<br/>
+---
 
 ### `$ specialties --list`
 
-<div align="center">
-
-![AI/ML](https://img.shields.io/badge/AI%2FML-0D1117?style=for-the-badge&logo=tensorflow&logoColor=BB86FC&labelColor=0D1117)
-![Full Stack](https://img.shields.io/badge/Full%20Stack%20Dev-0D1117?style=for-the-badge&logo=react&logoColor=BB86FC&labelColor=0D1117)
-![Automation Tooling](https://img.shields.io/badge/Automation%20Tooling-0D1117?style=for-the-badge&logo=githubactions&logoColor=BB86FC&labelColor=0D1117)
-![LLM Integration](https://img.shields.io/badge/LLM%20Integration-0D1117?style=for-the-badge&logo=openai&logoColor=BB86FC&labelColor=0D1117)
-
-</div>
-
-<br/>
-
 ### `$ expertise --table`
 
-<div align="center">
+| **Domain** | **Details** |
+|---|---|
+| Generative AI & Agents | LangGraph, LangChain, Model Context Protocol (MCP), RAG, Multi-Agent Architectures, Prompt Engineering |
+| Backend & LLM Infra | FastAPI, FastMCP, Pydantic V2, Multi-LLM Routing, Rate Limiting, PostgreSQL, REST APIs |
+| Full Stack Web Dev | React, TypeScript, Node.js, Express, MongoDB |
+| Data Engineering | ETL/ELT Pipelines, Data Ingestion & Warehousing, Databricks |
+| Cloud & Deployment | AWS, Vercel, Render, Git, GitHub |
+| Core CS Fundamentals | Data Structures & Algorithms, OOPs, DBMS |
 
-| Domain | Details |
-|:---|:---|
-| Full Stack Web Dev | React, Node.js, Express, MongoDB |
-| AI/ML Integration | LLM-powered chatbots (Groq LLaMA 3.3), RAG over PDFs/YouTube/web |
-| Backend & APIs | FastAPI, PostgreSQL, REST API design |
-| Core CS Fundamentals | DSA, OOPs, DBMS |
-| Automation / Agents | Modular agent-based systems (GitPython, repo analysis) |
-| Cloud & Deployment | AWS, Vercel, Render |
-
-</div>
-
-<br/>
+---
 
 ### `$ ls ./featured-projects`
 
-<details open>
-<summary><b> Study Mate — AI-Powered Study Platform</b></summary>
-<br/>
+**01. CortexGateway — Multi-LLM API Gateway**
 
-Full-stack AI-powered educational platform combining collaborative note sharing with an intelligent, context-aware study assistant that answers questions from PDFs, websites, and YouTube transcripts.
+Unified API layer providing seamless access to multiple Large Language Models with intelligent request routing, automatic provider failover, configurable rate limiting, and real-time budget controls to reduce single points of failure and optimize API costs at scale.
 
-| Stack | Scale | Impact |
-|:---|:---|:---|
-| React · Node.js · MongoDB · Groq LLaMA 3.3 | Upload, search, bookmark & download academic resources | Personalized, context-aware learning experience for students |
+| **Stack** | **Architecture** | **Key Impact** |
+|---|---|---|
+| Python · FastAPI · LLM APIs · Rate Limiting | Intelligent routing + automatic failover across providers | High availability during outages/latency spikes & enforced usage quotas |
 
-🔗 **Repo:** `EDIT_ME → your Study Mate GitHub URL`
-🔗 **Live:** `EDIT_ME → your Study Mate live deployment URL`
-
-</details>
-
-<details>
-<summary><b>🤖 AutoQA Agent — Repository Intelligence Platform</b></summary>
-<br/>
-
-AI-powered repository analysis platform that scans GitHub repositories, detects technology stacks, discovers API endpoints, and generates structured audit reports through a modular, agent-based architecture.
-
-| Stack | Scale | Impact |
-|:---|:---|:---|
-| FastAPI · PostgreSQL · React · GitPython | Automated codebase intelligence across any repo | Structured, repeatable software project auditing |
-
-🔗 **Repo:** `EDIT_ME → your AutoQA Agent GitHub URL`
-
-</details>
+🔗 **Repo:** [CortexGateway](https://github.com/pavaner2007/CortexGateway)
 
 <br/>
+
+**02. Nexus_MCP — Semantic MCP Routing Engine**
+
+MCP-native semantic routing layer that consolidates 20 SerpApi tool schemas into a single unified tool using `all-MiniLM-L6-v2` embeddings. Supports Single, Dual, and Fallback routing modes over FastAPI/FastMCP with Pydantic V2 normalization and an interactive React/TypeScript analytics dashboard.
+
+| **Stack** | **Benchmark** | **Key Impact** |
+|---|---|---|
+| FastMCP · FastAPI · SentenceTransformers · Pydantic V2 · React · TypeScript | Evaluated on a 53-query held-out benchmark | **97.4% reduction** in prompt tool tokens with **~13 ms** routing latency |
+
+🔗 **Repo:** [Nexus_MCP](https://github.com/pavaner2007/Nexus_MCP)
+
+<br/>
+
+**03. AutoQA-Agent — AI-Powered Repository Analysis**
+
+AI-powered repository analysis platform that scans GitHub repositories, automatically detects technology stacks, discovers API endpoints, and generates structured audit reports through a modular, agent-based architecture.
+
+| **Stack** | **Architecture** | **Key Impact** |
+|---|---|---|
+| FastAPI · PostgreSQL · React · GitPython | Modular multi-agent codebase scanner | Automated, repeatable software auditing & endpoint discovery |
+
+🔗 **Repo:** [AutoQA-Agent](https://github.com/pavaner2007/AutoQA-Agent)
+
+---
 
 ### `$ history --experience`
 
-> No formal industry work experience yet — currently focused on academic projects, hackathons, and self-driven builds while completing my B.E.
+**Agentic AI Intern — Aptitude Guru** *(May 2026 – June 2026)*
 
-<br/>
+- Engineered multi-step AI Agent workflows in Python using **LangChain**, **LangGraph**, and LLM APIs.
+- Applied prompt engineering and Retrieval-Augmented Generation (**RAG**).
+- Used **FastAPI** to integrate LLMs with external tools and databases.
+- Explored practical applications of Agentic AI and Generative AI.
+
+---
 
 ### `$ cat achievements.md`
 
-<div align="center">
+| **Achievement** | **Year** |
+|---|---|
+| 🏆 **Top 6 Finalist** — Hackathon 2026, Hosted by District Collectorate of Chittoor | 2026 |
+| 🏆 **Top 10 (of 386 Teams)** — Unsaid Talks AI Learnify GenAI Hackathon | 2025 |
 
-| Achievement | Year |
-|:---:|:---:|
-| 🏆 Top 10 of 386 Teams — Unsaid Talks Learnify - GenAI Challenge | 2025 |
-| 🏆 Top 6 Finalist — Hackathon, District Collectorate of Chittoor | 2026 |
-
-</div>
-
-<br/>
+---
 
 ### `$ education --badge`
 
-<div align="center">
+**Sri Eshwar College of Engineering**
 
-![Sri Eshwar](https://img.shields.io/badge/B.E._CSE(AIML)-Sri_Eshwar_College_of_Engineering-0D1117?style=for-the-badge&logo=googlescholar&logoColor=BB86FC&labelColor=0D1117)
-![CGPA](https://img.shields.io/badge/CGPA-7.8_(4th_Sem)-0D1117?style=for-the-badge&labelColor=0D1117&color=6A0DAD)
+- Degree: B.E. Computer Science and Engineering (AI & ML)
+- Duration: 2024 – 2028
+- Current Semester: 5th Semester
 
-**Certifications**
+---
 
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-Udemy_2025-0D1117?style=flat-square&labelColor=0D1117&color=6A0DAD)
-![Java](https://img.shields.io/badge/Programming_in_Java-NPTEL_2025-0D1117?style=flat-square&labelColor=0D1117&color=6A0DAD)
-![Salesforce](https://img.shields.io/badge/Agentforce_Specialist-Salesforce_2025-0D1117?style=flat-square&labelColor=0D1117&color=6A0DAD)
-![Design Thinking](https://img.shields.io/badge/Design_Thinking_–_A_Primer-NPTEL_2026-0D1117?style=flat-square&labelColor=0D1117&color=6A0DAD)
+### `$ certifications --list`
 
-</div>
-
-<br/>
+- Skill Rack: 2 Certificates
 
 ### `$ coding --profiles`
 
-<div align="center">
+**Skill Rack:** 178 Bronze Medals
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-130%2B_Solved-0D1117?style=for-the-badge&logo=leetcode&logoColor=BB86FC&labelColor=0D1117)](EDIT_ME_LEETCODE_PROFILE_URL)
-[![CodeChef](https://img.shields.io/badge/CodeChef-55%2B_Solved-0D1117?style=for-the-badge&logo=codechef&logoColor=BB86FC&labelColor=0D1117)](EDIT_ME_CODECHEF_PROFILE_URL)
-[![SkillRack](https://img.shields.io/badge/Skill_Rack-700%2B_Solved-0D1117?style=for-the-badge&labelColor=0D1117&color=6A0DAD)](EDIT_ME_SKILLRACK_PROFILE_URL)
-
-*LeetCode Global Rank: 1,363,186· Skill Rack: 178 Bronze, 2 Certificates*
-
-</div>
-
-<br/>
-
-### `$ github --analytics`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pavaner2007&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=BB86FC&icon_color=BB86FC&text_color=C9D1D9" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pavaner2007&theme=dark&hide_border=true&background=0D1117&ring=BB86FC&fire=BB86FC&currStreakLabel=BB86FC" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavaner2007&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=BB86FC&text_color=C9D1D9" width="48%"/>
-
-</div>
-
-<br/>
-
-### `$ github --trophies`
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=pavaner2007&theme=algolia&no-frame=true&no-bg=false&margin-w=8&margin-h=8&column=7" width="100%"/>
-
-</div>
-
-<br/>
+---
 
 ### `$ github --activity-graph`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pavaner2007&bg_color=0D1117&color=BB86FC&line=BB86FC&point=C9D1D9&area=true&hide_border=true" width="100%"/>
-
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=pavaner2007&bg_color=0D1117&color=C084FC&line=8B2FC9&point=E9D5FF&area=true&hide_border=true" width="100%"/>
 
 <br/>
 
-### `$ github --summary-cards`
+<img src="https://github-readme-stats.vercel.app/api?username=pavaner2007&show_icons=true&theme=transparent&hide_border=true&title_color=C084FC&icon_color=8B2FC9&text_color=94A3B8&bg_color=0D1117" height="170"/>
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details.svg?username=pavaner2007&theme=github_dark" width="100%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language.svg?username=pavaner2007&theme=github_dark" width="48%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language.svg?username=pavaner2007&theme=github_dark" width="48%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats.svg?username=pavaner2007&theme=github_dark" width="48%"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time.svg?username=pavaner2007&theme=github_dark&utcOffset=5.5" width="48%"/>
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavaner2007&layout=compact&theme=transparent&hide_border=true&title_color=C084FC&text_color=94A3B8&bg_color=0D1117" height="170"/>
 
 <br/>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/pavaner2007/pavaner2007/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://streak-stats.demolab.com?user=pavaner2007&theme=transparent&hide_border=true&ring=C084FC&fire=8B2FC9&currStreakLabel=C084FC&sideLabels=94A3B8&dates=64748B&background=0D1117" width="100%"/>
+
 </div>
+
+---
 
 ### `$ connect --with-me`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=BB86FC&labelColor=0D1117)](https://www.linkedin.com/in/pavan-e-r-969616327/)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=BB86FC&labelColor=0D1117)](mailto:eethamukkalaramadaspavan.2024aiml@sece.ac.in)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=BB86FC&labelColor=0D1117)](https://github.com/pavaner2007)
+**Interested in building something impactful together? Let's connect!**
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8B2FC9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pavan-e-r-969616327/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pavaner2007)
+
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eethamukkalaramadaspavan.2024aiml@sece.ac.in)
 
 <br/>
 
 *"Code is the closest thing we have to magic — write it like you mean it."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:9D4EDD&height=120&section=footer" width="100%"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:0D1117&height=120&section=footer" width="100%"/>
 
 </div>
